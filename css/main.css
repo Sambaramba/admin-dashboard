@@ -80,9 +80,10 @@ h1, h2, h3, h4, h5, h6 {
 
   /*FONT SIZES*/
   --small: 0.5rem;
-  --medium: 1rem;
+  --medium: 0.75rem;
   --large: 1.25rem;
   --x-large: 1.5rem;
+
   
 }
 
@@ -137,6 +138,40 @@ html, body {
   display: grid;
   grid-template-columns: 1fr clamp(8rem, 40%,23rem);
   grid-auto-rows: 1fr;
+  align-items: center;
+}
+
+[type=search],
+[type=button] {
+  border-radius: 0.75rem;
+}
+
+[type=search] {
+  width: 80%;
+  background-color: var(--pastel-purple);
+}
+
+#header > div:nth-of-type(1) {
+  justify-self: end;
+}
+
+#header > div:nth-of-type(2) {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+}
+
+#header > div:last-of-type {
+  justify-self: center;
+}
+
+[type=button] {
+  padding: 0.3125rem 1rem;
+  font-size: var(--medium);
+  background-color: var(--pastel-blue);
+}
+
+#header :not(button:last-of-type) {
+  margin-right: 0.5rem;
 }
 
 #main {
