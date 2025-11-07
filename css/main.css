@@ -100,6 +100,8 @@ html, body {
   height: 100vh;
 }
 
+/*------------GRID CONTAINER---------------*/
+
 #container {
   margin: 0 auto;
   width: clamp(30rem, 100%, 75rem);
@@ -112,6 +114,8 @@ html, body {
 #container > * {
   padding: 1rem;
 }
+
+/*------------SIDEBAR SECTION----------------*/
 
 #sidebar {
   background-color: var(--bold-purple);
@@ -135,6 +139,8 @@ html, body {
   align-content: start;
   gap: 1rem;
 }
+
+/*---------HEADER SECTION---------------------*/
 
 #header {
   background-color: var(--pastel-green);
@@ -178,6 +184,9 @@ html, body {
   margin-right: 0.5rem;
 }
 
+/*-----------MAIN SECTION--------------*/
+
 #main {
   background-color: var(--pastel-purple);
+  /* display: grid; */
 }
