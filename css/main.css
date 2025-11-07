@@ -78,6 +78,11 @@ h1, h2, h3, h4, h5, h6 {
   --pastel-green: hsl(var(--green-hue), var(--s), var(--l));
   --pastel-purple: hsl(var(--purple-hue), var(--s), var(--l));
 
+
+  /*Standard colors*/
+  --bold-purple: hsl(269, 90%, 51%);
+
+
   /*FONT SIZES*/
   --small: 0.5rem;
   --medium: 0.75rem;
@@ -109,8 +114,8 @@ html, body {
 }
 
 #sidebar {
-  background-color: var(--pastel-blue);
-  /* background-color: blue; */
+  background-color: var(--bold-purple);
+  color: white;
   grid-column: 1 / 2;
   grid-row: 1 / 3;
   display: grid;
@@ -123,12 +128,10 @@ html, body {
 }
 
 #sidebar > :not(:first-child) {
-  color: red;
   display: grid;
 }
 
 #sidebar > :last-child {
-  color: purple;
   align-content: start;
   gap: 1rem;
 }
@@ -167,7 +170,8 @@ html, body {
 [type=button] {
   padding: 0.3125rem 1rem;
   font-size: var(--medium);
-  background-color: var(--pastel-blue);
+  background-color: var(--bold-purple);
+  color: white;
 }
 
 #header :not(button:last-of-type) {
