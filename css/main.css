@@ -227,11 +227,14 @@ label,
 
 #card-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+  grid-auto-rows: 1fr;
 }
 
 .card {
-  height: 6rem;
+  /* background-color: var(--pastel-green); */
+  /* height: auto; */
 }
 
 #main > :not(:first-child) {
@@ -240,6 +243,14 @@ label,
 
 .card p {
   font-size: var(--small);
+}
+
+#announcements > div,
+#trending > div,
+.card {
+  background-color: var(--pastel-green);
+  border-radius: 0.5rem;
+  padding: 1rem;
 }
 
 #announcements p:first-of-type {
