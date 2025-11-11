@@ -80,8 +80,11 @@ h1, h2, h3, h4, h5, h6 {
 
 
   /*Standard colors*/
-  --bold-purple: hsl(254, 95%, 59%);
+  --bold-purple: hsl(249, 72%, 33%);
   --yellow: hsl(51, 97%, 69%);
+  --orange: hsl(30, 96%, 52%);
+
+  --blue: hsl(218, 75%, 72%);
 
 
   /*FONT SIZES*/
@@ -235,6 +238,7 @@ label,
 }
 
 .card {
+  border-left: 0.5rem solid var(--orange);
   /* background-color: var(--pastel-green); */
   /* height: auto; */
 }
