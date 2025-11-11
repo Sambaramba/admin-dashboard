@@ -89,7 +89,7 @@ h1, h2, h3, h4, h5, h6 {
 
   /*FONT SIZES*/
   --x-small: 0.5rem;
-  --small: 0.6125rem;
+  --small: 0.6875rem;
   --medium: 0.75rem;
   --large: 1.25rem;
   --x-large: 1.5rem;
@@ -216,6 +216,12 @@ label,
   padding-bottom: 3rem;
 }
 
+.card p, 
+#announcements p:last-of-type,
+#trending p {
+  font-size: var(--small);
+}
+
 #main > div {
   display: grid;
   /* grid-template-columns: 1fr; */
@@ -247,9 +253,7 @@ label,
   grid-column: 2 / 3;
 }
 
-.card p {
-  font-size: var(--small);
-}
+
 
 #announcements > div,
 #trending > div,
