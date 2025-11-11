@@ -253,6 +253,13 @@ label,
   grid-column: 2 / 3;
 }
 
+#announcements > div,
+#trending > div {
+  display: grid;
+  align-items: center;
+  grid-auto-rows: 1fr;
+}
+
 
 
 #announcements > div,
