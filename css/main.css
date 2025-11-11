@@ -172,12 +172,15 @@ label,
 
 [type=search],
 [type=button] {
-  border-radius: 0.75rem;
+  border-radius: 1rem;
+  border: none;
+  padding: 0.25rem;
 }
 
 [type=search] {
   width: 80%;
   background-color: var(--pastel-blue);
+  /* font-weight: bold; */
 }
 
 #header > div:nth-of-type(1) {
@@ -194,14 +197,16 @@ label,
 }
 
 [type=button] {
-  padding: 0.3125rem 1rem;
+  padding: 0.5625rem 0;
+  width: 5rem;
+  /* text-align: center; */
   font-size: var(--medium);
   background-color: var(--bold-purple);
   color: white;
 }
 
 #header :not(button:last-of-type) {
-  margin-right: 0.5rem;
+  margin-right: 1rem;
 }
 
 /*-----------MAIN SECTION--------------*/
