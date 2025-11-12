@@ -120,6 +120,12 @@ label,
   font-weight: bold;
 }
 
+.icon {
+  width: 25%;
+  height: 25%;
+  filter: invert(100%);
+}
+
 /*------------GRID CONTAINER---------------*/
 
 #container {
@@ -145,6 +151,9 @@ label,
   display: grid;
   grid-template-rows: 4rem 14rem 1fr;
   gap: 2rem;
+}
+#sidebar * {
+  color: white;
 }
 
 #sidebar > :first-child {
