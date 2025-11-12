@@ -165,7 +165,7 @@ label,
   background-color: var(--yellow);
   background-color: white;
   display: grid;
-  grid-template-columns: 1fr clamp(8rem, 40%,23rem);
+  grid-template-columns: 1fr clamp(8rem, 40%,20rem);
   grid-auto-rows: 1fr;
   align-items: center;
 }
@@ -193,7 +193,11 @@ label,
 }
 
 #header > div:last-of-type {
-  justify-self: center;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* justify-content: center;
+  align-items: center; */
+  /* justify-items: space-between; */
 }
 
 [type=button] {
@@ -206,7 +210,7 @@ label,
 }
 
 #header :not(button:last-of-type) {
-  margin-right: 1rem;
+  /* margin-right: 1rem; */
 }
 
 /*-----------MAIN SECTION--------------*/
