@@ -121,9 +121,11 @@ label,
 }
 
 .icon {
-  width: 25%;
-  height: 25%;
+  width: 1.25rem;
+  height: 1.25rem;
   filter: invert(100%);
+  /* background: rgba(255, 0, 0, 0.2); */
+  transform: translateY(-0.0625rem);
 }
 
 /*------------GRID CONTAINER---------------*/
@@ -162,11 +164,25 @@ label,
 
 #sidebar > :not(:first-child) {
   display: grid;
+  /* grid-auto-rows: 1fr; */
+  /* justify-items: center; */
+  align-items: center;
+}
+
+#sidebar > :not(:first-child) > * {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  /* grid-template-rows: 2.5rem; */
+  /* align-items: center; */
 }
 
 #sidebar > :last-child {
   align-content: start;
   gap: 1rem;
+}
+
+#side-middle > div > * {
+  align-self: center;
 }
 
 /*---------HEADER SECTION---------------------*/
