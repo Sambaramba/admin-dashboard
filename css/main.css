@@ -150,7 +150,7 @@ label,
   grid-column: 1 / 2;
   grid-row: 1 / 3;
   display: grid;
-  grid-template-rows: 3.5rem 14rem 1fr;
+  grid-template-rows: 3rem 14.25rem 1fr;
   gap: 2rem;
   padding: 0.875rem;
 }
@@ -173,17 +173,8 @@ label,
 
 #sidebar > :not(:first-child) {
   display: grid;
-  /* grid-auto-rows: 1fr; */
-  /* justify-items: center; */
   align-items: center;
   gap: 1rem;
-}
-
-#sidebar > :not(:first-child) > * {
-  /* display: grid;
-  grid-template-columns: 2rem 1fr; */
-  /* grid-template-rows: 2.5rem; */
-  /* align-items: center; */
 }
 
 #sidebar > div > * {
@@ -199,7 +190,7 @@ label,
 
 #sidebar > :last-child {
   align-content: start;
-  /* gap: 1rem; */
+  margin-top: 1.5rem;
 }
 
 #side-middle > div > * {
