@@ -206,6 +206,8 @@ label,
   grid-template-columns: 1fr clamp(8rem, 40%,20rem);
   grid-auto-rows: 1fr;
   align-items: center;
+  padding-top: 0;
+  padding-right: 2rem;
 }
 
 [type=search],
@@ -233,9 +235,9 @@ label,
 #header > div:last-of-type {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  /* justify-content: center;
-  align-items: center; */
-  /* justify-items: space-between; */
+  /* justify-content: center; */
+  align-items: center;
+  justify-items: center;
 }
 
 [type=button] {
