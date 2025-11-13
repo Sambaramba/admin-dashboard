@@ -151,7 +151,7 @@ label,
   display: grid;
   grid-template-rows: 3.5rem 14rem 1fr;
   gap: 2rem;
-  padding-left: 1rem;
+  padding: 0.875rem;
 }
 #sidebar * {
   color: white;
@@ -175,6 +175,7 @@ label,
   /* grid-auto-rows: 1fr; */
   /* justify-items: center; */
   align-items: center;
+  gap: 1rem;
 }
 
 #sidebar > :not(:first-child) > * {
@@ -188,11 +189,16 @@ label,
   display: grid;
   grid-template-columns: 2.5rem 1fr;
   align-items: center;
+  gap: 0.5625rem;
+}
+
+#sidebar > * img {
+  justify-self: center;
 }
 
 #sidebar > :last-child {
   align-content: start;
-  gap: 1rem;
+  /* gap: 1rem; */
 }
 
 #side-middle > div > * {
