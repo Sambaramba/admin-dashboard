@@ -139,6 +139,7 @@ label,
 
 #container > * {
   padding: 1rem;
+  padding-right: 1.75rem;
 }
 
 /*------------SIDEBAR SECTION----------------*/
