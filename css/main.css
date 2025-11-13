@@ -92,7 +92,7 @@ h1, h2, h3, h4, h5, h6 {
   --small: 0.6875rem;
   --medium: 0.75rem;
   --large: 1.25rem;
-  --x-large: 1.5rem;
+  --x-large: 1.3785rem;
 
   
 }
@@ -130,9 +130,9 @@ label,
 
 #container {
   margin: 0 auto;
-  width: clamp(30rem, 100%, 75rem);
+  width: clamp(30rem, 100%, 73.5rem);
   display: grid;
-  grid-template-columns: minmax(14rem,1fr) 4fr;
+  grid-template-columns: minmax(15.5rem, 1fr) 4fr;
   grid-template-rows: minmax(9rem, 1fr) 5fr;
   height: 100%;
 }
