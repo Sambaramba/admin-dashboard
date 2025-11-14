@@ -135,6 +135,11 @@ label,
   height: 1.25rem;
 }
 
+.avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
 /*------------GRID CONTAINER---------------*/
 
 #container {
