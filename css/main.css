@@ -218,9 +218,7 @@ label,
   grid-template-columns: 1fr clamp(8rem, 40%,20rem);
   grid-auto-rows: 1fr;
   align-items: center;
-  padding-top: 0;
-  padding-right: 2rem;
-  padding-bottom: 0.5rem;
+  padding: 0rem 2rem 0.5rem 2.125rem;
 }
 
 [type=submit] {
@@ -239,11 +237,20 @@ label,
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   justify-self: end;
+  /* justify-self:center; */
   padding-right: 2rem;
 }
 
 #header > div:nth-of-type(1) > img:first-of-type {
   justify-self: center;
+}
+
+/* #header > div:nth-of-type(1) > img:last-of-type {
+  justify-self: center;
+} */
+
+#header > div:nth-of-type(1) > span {
+  /* justify-self: start; */
 }
 
 
