@@ -253,6 +253,7 @@ label,
   grid-template-columns: repeat(3, 1fr);
   justify-self: end;
   /* justify-self:center; */
+  align-items: center;
   padding-right: 2rem;
 }
 
@@ -264,8 +265,8 @@ label,
   justify-self: center;
 } */
 
-#header > div:nth-of-type(1) > span {
-  /* justify-self: start; */
+#header > div:nth-of-type(1) span {
+  justify-self: start;
 }
 
 
