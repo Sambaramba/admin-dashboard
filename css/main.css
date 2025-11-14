@@ -63,6 +63,14 @@ h1, h2, h3, h4, h5, h6 {
 
 /*-----------PROJECT STYLES---------------*/
 
+@font-face {
+  font-family: 'Roboto';
+  src: url(../fonts/Roboto-VariableFont_wdth\,wght.ttf) format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   /* base colors */
   --blue-hue: 220;
@@ -104,9 +112,9 @@ h1 {
 }
 
 
-/* * {
-  border: 1px solid grey;
-} */
+* {
+  font-family: 'Roboto';
+}
 
 html, body {
   height: 100vh;
