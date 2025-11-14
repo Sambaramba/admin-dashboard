@@ -1,5 +1,13 @@
 @import "normalize.css";
 
+@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* 1. Use a more-intuitive box-sizing model */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -20,7 +28,7 @@
 
 body {
   /* 4. Add system font stack*/
-  font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font-family: 'Roboto', system-ui, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   /* 5. Add accessible line-height */
   line-height: 1.5;
   /* 6. Improve text rendering */
@@ -63,13 +71,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /*-----------PROJECT STYLES---------------*/
 
-@font-face {
-  font-family: 'Roboto';
-  src: url(../fonts/Roboto-VariableFont_wdth\,wght.ttf) format('truetype');
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
+
 
 :root {
   /* base colors */
