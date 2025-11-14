@@ -222,23 +222,6 @@ label,
   padding-right: 2rem;
 }
 
-#header > div:nth-of-type(1) {
-  justify-self: end;
-}
-
-#header > div:nth-of-type(2) {
-  display: grid;
-  grid-template-columns: 4rem 1fr;
-}
-
-#header > div:last-of-type {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  /* justify-content: center; */
-  align-items: center;
-  justify-items: center;
-}
-
 [type=submit] {
   background-color: inherit;
   border: none;
@@ -251,6 +234,33 @@ label,
   /* font-weight: bold; */
 }
 
+#header > div:nth-of-type(1) {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-self: end;
+  padding-right: 2rem;
+}
+
+#header > div:nth-of-type(1) > img:first-of-type {
+  justify-self: center;
+}
+
+
+#header > div:nth-of-type(2) {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+}
+
+
+#header > div:last-of-type {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* justify-content: center; */
+  align-items: center;
+  justify-items: center;
+}
+
+
 [type=button] {
   padding: 0.5625rem 0;
   width: 5rem;
@@ -258,10 +268,6 @@ label,
   font-size: var(--medium);
   background-color: var(--bold-purple);
   color: white;
-}
-
-#header :not(button:last-of-type) {
-  /* margin-right: 1rem; */
 }
 
 /*-----------MAIN SECTION--------------*/
