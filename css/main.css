@@ -220,6 +220,7 @@ label,
   align-items: center;
   padding-top: 0;
   padding-right: 2rem;
+  padding-bottom: 0.5rem;
 }
 
 [type=submit] {
@@ -249,6 +250,15 @@ label,
 #header > div:nth-of-type(2) {
   display: grid;
   grid-template-columns: 4rem 1fr;
+}
+
+#header > div:nth-of-type(2) p:first-of-type {
+  font-size: var(--small);
+  font-weight: bold;
+}
+
+#header > div:nth-of-type(2) p:last-of-type {
+  font-size: var(--large);
 }
 
 
