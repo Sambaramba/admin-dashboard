@@ -18,3 +18,16 @@ shield-check created by google
 source-fork Created by Austin Andrews
 star-plus-outline created by Michael Irigoyen
 view-dashboard created by Google
+
+avatar icons:-
+
+Freepik panda free icon <a href="https://www.flaticon.com/free-icons/animals" title="animals icons">Animals icons created by Freepik - Flaticon</a>
+
+Freepik meerkat free icon <a href="https://www.flaticon.com/free-icons/animals" title="animals icons">Animals icons created by Freepik - Flaticon</a>
+
+Freepik Rabbit free icon <a href="https://www.flaticon.com/free-icons/animals" title="animals icons">Animals icons created by Freepik - Flaticon</a>
+
+Freepik Dragon free icon <a href="https://www.flaticon.com/free-icons/animals" title="animals icons">Animals icons created by Freepik - Flaticon</a>
+
+
+
