@@ -385,6 +385,22 @@ label,
   font-size: var(--x-small);
 }
 
+#trending {
+  margin-top: 1rem;
+}
+
+#trending > div {
+  padding: 0.625rem 1.0625rem 0.75rem 1.0625rem;
+}
+
+#trending > div > div {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  align-items: center;
+  gap: 0.25rem;
+  
+}
+
 #trending p {
   font-size: var(--small);
 }
