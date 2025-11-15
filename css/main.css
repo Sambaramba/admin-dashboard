@@ -157,6 +157,7 @@ label,
   grid-template-columns: minmax(15.5rem, 1fr) 4fr;
   grid-template-rows: minmax(9rem, 1fr) 5fr;
   height: 100%;
+  background-color: var(--pastel-blue);
 }
 
 #container > * {
@@ -242,6 +243,7 @@ label,
   grid-auto-rows: 1fr;
   align-items: center;
   padding: 0rem 2rem 0.5rem 2.125rem;
+  margin-bottom: 0.5rem;
 }
 
 #header > * {
@@ -334,6 +336,7 @@ label,
   gap: 1rem;
   padding-top: 1.6875rem;
   padding-bottom: 3.5rem;
+  /* margin-top: 0.5rem; */
 }
 
 .card p, 
