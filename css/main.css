@@ -95,6 +95,7 @@ h1, h2, h3, h4, h5, h6 {
   --orange: hsl(30, 96%, 52%);
 
   --blue: hsl(218, 75%, 72%);
+  --blue-shadow: hsl(220, 57%, 80%);
 
 
   /*FONT SIZES*/
@@ -128,6 +129,13 @@ label,
 #header span,
 #header p:last-of-type {
   font-weight: bold;
+}
+
+#header,
+.card,
+#announcements > div,
+#trending > div {
+  box-shadow: 0 0.25rem 0.25rem -0.0625rem var(--blue-shadow);
 }
 
 .icon {
