@@ -261,7 +261,13 @@ label,
 }
 
 #header > div:nth-of-type(1) > img:first-of-type {
-  justify-self: center;
+  justify-self: end;
+}
+
+#header > div:nth-of-type(2) {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  gap: 0.75rem;
 }
 
 /* #header > div:nth-of-type(1) > img:last-of-type {
@@ -273,9 +279,8 @@ label,
 }
 
 
-#header > div:nth-of-type(2) {
-  display: grid;
-  grid-template-columns: 4rem 1fr;
+#header > :nth-child(2) > .avatar {
+  justify-self: center;
 }
 
 #header > div:nth-of-type(2) .avatar {
