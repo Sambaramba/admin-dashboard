@@ -370,9 +370,17 @@ label,
 }
 
 .card {
+  display: grid;
   border-left: 0.5rem solid var(--orange);
   /* background-color: var(--pastel-green); */
-  /* height: auto; */
+  height: 175px;
+}
+
+.card > :last-child {
+  display: grid;
+  grid-template-columns:repeat(3, 1fr);
+  justify-self: end;
+  align-items: end;
 }
 
 #main > :not(:first-child) {
