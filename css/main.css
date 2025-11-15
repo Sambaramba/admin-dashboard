@@ -236,6 +236,10 @@ label,
   padding: 0rem 2rem 0.5rem 2.125rem;
 }
 
+#header > * {
+  align-items: center;
+}
+
 [type=submit] {
   background-color: inherit;
   border: none;
@@ -253,7 +257,6 @@ label,
   grid-template-columns: repeat(3, 1fr);
   justify-self: end;
   /* justify-self:center; */
-  align-items: center;
   padding-right: 2rem;
 }
 
@@ -294,7 +297,6 @@ label,
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   /* justify-content: center; */
-  align-items: center;
   justify-items: center;
 }
 
