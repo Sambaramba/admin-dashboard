@@ -120,6 +120,7 @@ h1 {
 }
 
 html, body {
+  width: 100vw;
   height: 100vh;
   background-color: black;
 }
@@ -313,12 +314,14 @@ label,
   grid-template-columns: repeat(3, 1fr);
   /* justify-content: center; */
   justify-items: center;
+  gap: 0.125rem;
 }
 
 
 [type=button] {
   padding: 0.5625rem 0;
   width: 5rem;
+  width: clamp(3rem, 100%,5rem);
   /* text-align: center; */
   font-size: var(--medium);
   background-color: var(--bold-purple);
