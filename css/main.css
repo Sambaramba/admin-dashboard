@@ -110,9 +110,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /*----------FONT SIZE GROUPS------------*/
 
-h1 {
 
-}
 
 
 * {
@@ -124,6 +122,18 @@ html, body {
   height: 100vh;
   background-color: black;
 }
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+/*---------MULTI SECTION GROUPINGS-----------*/
 
 label,
 #sidebar,
@@ -139,15 +149,24 @@ label,
   box-shadow: 0 0.25rem 0.25rem -0.0625rem var(--blue-shadow);
 }
 
-.icon {
-  width: 1.25rem;
-  height: 1.25rem;
+#announcements > div,
+#trending > div,
+.card {
+  background-color: var(--yellow);
+  background-color: white;
+  border-radius: 0.5rem;
+  padding: 1rem;
 }
 
-.avatar {
-  width: 2.5rem;
-  height: 2.5rem;
+#announcements > div,
+#trending > div,
+.card {
+  background-color: var(--yellow);
+  background-color: white;
+  border-radius: 0.5rem;
+  padding: 1rem;
 }
+
 
 /*------------GRID CONTAINER---------------*/
 
@@ -281,10 +300,6 @@ label,
   gap: 0.75rem;
 }
 
-/* #header > div:nth-of-type(1) > img:last-of-type {
-  justify-self: center;
-} */
-
 #header > div:nth-of-type(1) span {
   justify-self: start;
 }
@@ -322,7 +337,6 @@ label,
   padding: 0.5625rem 0;
   width: 5rem;
   width: clamp(3rem, 100%,5rem);
-  /* text-align: center; */
   font-size: var(--medium);
   background-color: var(--bold-purple);
   color: white;
@@ -374,6 +388,7 @@ label,
   border-left: 0.5rem solid var(--orange);
   /* background-color: var(--pastel-green); */
   height: 175px;
+  padding-bottom: 0.5rem;
 }
 
 .card > :last-child {
@@ -399,17 +414,6 @@ label,
   display: grid;
   align-items: center;
   grid-auto-rows: 1fr;
-}
-
-
-
-#announcements > div,
-#trending > div,
-.card {
-  background-color: var(--yellow);
-  background-color: white;
-  border-radius: 0.5rem;
-  padding: 1rem;
 }
 
 #announcements p:first-of-type {
