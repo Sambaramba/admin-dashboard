@@ -102,7 +102,7 @@ h1, h2, h3, h4, h5, h6 {
   --xx-small: 0.625rem;
   --x-small: 0.725rem;
   --small: 0.8rem;
-  --medium: 1.25rem;
+  --medium: 0.9375rem;
   --large: 1.25rem;
   --x-large: 1.3785rem;
 
@@ -110,6 +110,12 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /*----------FONT SIZE GROUPS------------*/
+
+
+#header > :nth-child(2) :last-child,
+h5  {
+  font-size: var(--medium);
+}
 
 
 
@@ -168,7 +174,6 @@ label,
   border-radius: 0.5rem;
   padding: 1rem;
 }
-
 
 /*------------GRID CONTAINER---------------*/
 
@@ -339,7 +344,7 @@ label,
   padding: 0.5625rem 0;
   width: 5rem;
   width: clamp(3rem, 100%,5rem);
-  font-size: var(--medium);
+  font-size: var(--small);
   background-color: var(--bold-purple);
   color: white;
 }
