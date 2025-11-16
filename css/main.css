@@ -380,8 +380,15 @@ label,
   display: grid;
   grid-template-columns:repeat(3, 1fr);
   justify-self: end;
-  align-items: end;
+  align-items: center;
+  gap: 1.25rem;
+  padding-right: 0.8625rem;
+  
 }
+
+/* .card > :last-child :last-child {
+  
+} */
 
 #main > :not(:first-child) {
   grid-column: 2 / 3;
