@@ -99,9 +99,10 @@ h1, h2, h3, h4, h5, h6 {
 
 
   /*FONT SIZES*/
-  --x-small: 0.5rem;
-  --small: 0.6875rem;
-  --medium: 0.75rem;
+  --xx-small: 0.625rem;
+  --x-small: 0.75rem;
+  --small: 0.8rem;
+  --medium: 1.25rem;
   --large: 1.25rem;
   --x-large: 1.3785rem;
 
@@ -109,6 +110,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /*----------FONT SIZE GROUPS------------*/
+
 
 
 
@@ -320,7 +322,7 @@ label,
 }
 
 #header > div:nth-of-type(2) p:last-of-type {
-  font-size: var(--large);
+  font-size: var(--x-large);
 }
 
 
@@ -422,7 +424,7 @@ label,
 }
 
 #announcements p:last-of-type {
-  font-size: var(--x-small);
+  font-size: var(--xx-small);
 }
 
 #trending {
