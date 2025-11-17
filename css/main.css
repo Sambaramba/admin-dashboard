@@ -182,7 +182,7 @@ label,
   width: clamp(30rem, 100%, 73.5rem);
   display: grid;
   grid-template-columns: minmax(15.5rem, 1fr) 4fr;
-  grid-template-rows: minmax(9rem, 1fr) 5fr;
+  grid-template-rows: minmax(9.5625rem, 1fr) 5fr;
   height: 100%;
   background-color: var(--pastel-blue);
 }
