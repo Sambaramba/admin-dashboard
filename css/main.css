@@ -167,13 +167,10 @@ label,
   padding: 1rem;
 }
 
-#announcements > div,
-#trending > div,
-.card {
-  background-color: var(--yellow);
-  background-color: white;
-  border-radius: 0.5rem;
-  padding: 1rem;
+.card p,
+#announcements p:last-of-type,
+#trending p:last-of-type {
+  color: grey;
 }
 
 /*------------GRID CONTAINER---------------*/
