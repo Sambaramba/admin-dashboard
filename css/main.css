@@ -151,11 +151,11 @@ label,
   font-weight: bold;
 }
 
-#header,
+
 .card,
 #announcements > div,
 #trending > div {
-  box-shadow: 0 0.25rem 0.25rem -0.0625rem var(--blue-shadow);
+  box-shadow: 0.15rem 0.25rem 0.25rem -0.0625rem var(--blue-shadow);
 }
 
 #announcements > div,
@@ -273,6 +273,7 @@ label,
   padding: 0rem 2rem 0.5rem 2.125rem;
   margin-bottom: 0.5rem;
   margin-top: -0.25rem;
+  box-shadow: 0 0.25rem 0.25rem -0.0625rem var(--blue-shadow);
 }
 
 #header > * {
