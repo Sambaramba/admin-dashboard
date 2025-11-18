@@ -322,9 +322,6 @@ label,
 #header > div:nth-of-type(1) {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  justify-self: end;
-  /* justify-self:center; */
-  padding-right: 2rem;
 }
 
 #header > div:nth-of-type(1) > img:first-of-type {
@@ -471,13 +468,18 @@ label,
   grid-auto-rows: 1fr;
 }
 
-#announcements p:first-of-type {
-  font-weight: bold;
+#announcements > :last-child {
+  padding: 1.4375rem 1.125rem 0.3875rem 1.125rem;
 }
 
 #announcements > div > div {
   display: grid;
   gap: 0.125rem;
+  /* padding-left: 0.5rem; */
+}
+
+#announcements p:first-of-type {
+  font-weight: bold;
 }
 
 /* #announcements > div > :not(div:last-child) {
@@ -494,6 +496,7 @@ label,
   background: var(--light-grey);
   opacity: 0.5;
   width: 100%;
+  width: 12rem;
   height: 1px;
   top: 10px;
 }
