@@ -418,10 +418,14 @@ label,
 
 .card {
   display: grid;
-  border-left: 0.5rem solid var(--orange);
+  border-left: 0.4375rem solid var(--orange);
   /* background-color: var(--pastel-green); */
   height: 175px;
-  padding-bottom: 0.5rem;
+  padding: 1.5rem 1rem 0.5rem 1.125rem;
+}
+
+.card > :first-child {
+  /* align-self: center; */
 }
 
 .card > :last-child {
