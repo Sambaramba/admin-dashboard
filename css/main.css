@@ -398,7 +398,7 @@ label,
 #trending {
   display: grid;
   /* grid-template-columns: 1fr; */
-  grid-template-rows: 2rem 1fr;
+  grid-template-rows: 1.75rem 1fr;
 }
 
 #main > :first-child {
@@ -438,13 +438,9 @@ label,
   
 } */
 
-#announcements,
-#trending {
-  height: 18rem;
-}
 
 #announcements {
-  height: 18.5rem;
+  height: 18.25rem;
 }
 
 /* #main > :not(:first-child) {
@@ -494,7 +490,8 @@ label,
 }
 
 #trending {
-  margin-top: 1rem;
+  margin-top: 1.5rem;
+  height: 18rem;
 }
 
 #trending > div {
