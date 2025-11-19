@@ -470,12 +470,14 @@ label,
 
 #announcements > :last-child {
   padding: 1.4375rem 1.125rem 0.3875rem 1.125rem;
+  grid-template-rows: 1fr 0.0625rem 1fr 0.0625rem 1fr;
 }
 
 #announcements > div > div {
   display: grid;
   gap: 0.125rem;
-  /* padding-left: 0.5rem; */
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
 }
 
 #announcements p:first-of-type {
@@ -487,10 +489,12 @@ label,
 } */
 
 .divider {
-  position: relative;
+  /* position: relative; */
+  background-color: var(--light-grey);
+  height: 0.0625rem;
 }
 
-.divider::after {
+/* .divider::after {
   content: "";
   position: relative;
   background: var(--light-grey);
@@ -499,7 +503,7 @@ label,
   width: 12rem;
   height: 1px;
   top: 10px;
-}
+} */
 
 #trending {
   margin-top: 1.5rem;
