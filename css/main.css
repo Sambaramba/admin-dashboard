@@ -470,9 +470,12 @@ label,
 
 #announcements > :last-child {
   padding: 1.4375rem 1.3125rem 0.3875rem 1.4375rem;
-  grid-template-rows: auto 0.0625rem auto 0.0625rem auto;
-  padding-top: 0.75rem;
-  padding-bottom: 0.5rem;
+  /* grid-template-rows: auto 0.0625rem auto 0.0625rem auto; */
+  grid-template-rows: repeat(5, auto);
+  /* padding-top: 0.75rem; */
+  padding-top: 1.25rem;
+  /* padding-bottom: 0.5rem; */
+  padding-bottom: 0.75rem;
 }
 
 #announcements > div > div {
