@@ -333,7 +333,7 @@ label,
 }
 
 #header > div:nth-of-type(1) span {
-  justify-self: start;
+  /* justify-self: start; */
 }
 
 
@@ -364,7 +364,7 @@ label,
 #header > div:last-of-type {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  /* justify-content: center; */
+  grid-template-columns: repeat(3,auto);
   justify-items: center;
   gap: 0.125rem;
   margin-top: 0.25rem;
@@ -392,7 +392,7 @@ label,
   /* align-content: center; */
   gap: 1rem;
   padding-top: 1.25rem;
-  padding-bottom: 3.5rem;
+  padding-bottom: 3.25rem;
   /* margin-top: 0.5rem; */
 }
 
@@ -511,8 +511,8 @@ label,
 } */
 
 #trending {
-  margin-top: 1.5rem;
-  height: 18rem;
+  margin-top: 2rem;
+  height: 17.75rem;
 }
 
 #trending > div {
